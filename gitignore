@@ -1,0 +1,213 @@
+# =============================================================
+# .gitignore — Memory-Aware Data Pipeline for Edge AI
+# =============================================================
+
+
+# =============================================================
+# PYTHON COMPILED FILES AND CACHE
+# =============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+
+# =============================================================
+# PYTHON PACKAGE AND DISTRIBUTION
+# =============================================================
+
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+MANIFEST
+
+
+# =============================================================
+# VIRTUAL ENVIRONMENTS
+# =============================================================
+
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+
+# =============================================================
+# TESTING AND COVERAGE
+# =============================================================
+
+.pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+
+# =============================================================
+# JUPYTER NOTEBOOKS CHECKPOINTS
+# =============================================================
+
+.ipynb_checkpoints/
+*.ipynb
+
+
+# =============================================================
+# ENVIRONMENT AND SECRETS
+# =============================================================
+
+.env
+.env.local
+.env.*.local
+*.env
+secrets.py
+config.local.py
+
+
+# =============================================================
+# OPERATING SYSTEM FILES
+# =============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# =============================================================
+# EDITOR AND IDE FILES
+# =============================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Spyder
+.spyderproject.cfg
+.spyproject/
+
+# Rope
+.ropeproject/
+
+
+# =============================================================
+# LOGS AND TEMPORARY FILES
+# =============================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+logs/
+log/
+
+
+# =============================================================
+# DATA FILES (generated outputs — not source data)
+# =============================================================
+
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.csv
+*.parquet
+output/
+outputs/
+results/
+data/processed/
+data/generated/
+
+
+# =============================================================
+# DOCUMENTATION BUILD ARTIFACTS
+# =============================================================
+
+docs/_build/
+docs/build/
+site/
+.mkdocs/
+
+
+# =============================================================
+# MYPY AND TYPE CHECKING
+# =============================================================
+
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+
+# =============================================================
+# PROFILING
+# =============================================================
+
+*.prof
+*.lprof
